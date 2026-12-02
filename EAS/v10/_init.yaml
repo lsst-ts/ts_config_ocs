@@ -62,7 +62,7 @@ louver:
   downwind_interval: 50.0 # %; nighttime step for downwind louvers
   wind_interval: 120.0 # s; outside wind direction average
   anemometer_interval: 60.0 # s; inside windspeed average
-  nighttime_adjustment_interval: 15.0 # s between nighttime steps
+  nighttime_adjustment_interval: 60.0 # s between nighttime steps
 features_to_disable:
   - forecast  # disabled due to unreliable forecast updates
 twilight_definition: astronomical
