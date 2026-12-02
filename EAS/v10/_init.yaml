@@ -56,12 +56,12 @@ louver:
   louver_exposed_command: 50.0 # %; the daytime cap
   sun_altitude_threshold: -1.0 # deg; sun altitude dividing day and night louver control
   nighttime_vent_delay: 1800.0 # s after the louvers open before nighttime control starts
-  inside_windspeed_threshold: 2.0 # m/s; target windspeed inside the dome
-  inside_windspeed_deadband: 0.2 # m/s either side of the target
-  upwind_interval: 10.0 # %; nighttime step for upwind louvers
-  downwind_interval: 25.0 # %; nighttime step for downwind louvers
-  wind_interval: 60.0 # s; outside wind direction average
-  anemometer_interval: 15.0 # s; inside windspeed average
+  inside_windspeed_threshold: 4.0 # m/s; target windspeed inside the dome
+  inside_windspeed_deadband: 0.5 # m/s either side of the target
+  upwind_interval: 25.0 # %; nighttime step for upwind louvers
+  downwind_interval: 50.0 # %; nighttime step for downwind louvers
+  wind_interval: 120.0 # s; outside wind direction average
+  anemometer_interval: 60.0 # s; inside windspeed average
   nighttime_adjustment_interval: 15.0 # s between nighttime steps
 features_to_disable:
   - forecast  # disabled due to unreliable forecast updates

@@ -1,1 +1,2 @@
 Synchronized ``EAS/v10/_init.yaml`` with the ``v9`` tuning made since ``v10`` was created: glycol dew point constraint disabled (``glycol_dew_point_margin: -100``), TMA convergence ``timeout`` 60 s, ``fan_speed_max`` 1500, ``fan_glycol_heater_offset_max`` -2.0.
+Retuned ``EAS/v10`` nighttime louver control: inside windspeed target 4.0 m/s with 0.5 m/s deadband, upwind/downwind steps 25%/50%, outside wind direction averaged over 120 s, inside anemometers averaged over 60 s; adjustment interval unchanged at 15 s.
