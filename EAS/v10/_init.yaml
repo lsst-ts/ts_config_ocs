@@ -13,7 +13,7 @@ hvac:
   glycol_band_low: -10.0
   glycol_band_high: -5.0
   glycol_average_offset: -7.5
-  glycol_dew_point_margin: 1.0
+  glycol_dew_point_margin: -100 # disable glycol setpoint constraint
   glycol_setpoints_delta: 1.0
   glycol_absolute_minimum: -10.0
   glycol_absolute_maximum: 10.0 # while PCS chiller is on cold EGW
@@ -26,7 +26,7 @@ tma:
     mode: wait_for_convergence  # time_delay, wait_for_convergence, evening_controlled_convergence
     tolerance_positive: 0.5 # convergence criteria
     tolerance_negative: 0.5 # convergence criteria
-    timeout: 3600.0 # convergence timeout
+    timeout: 60.0 # convergence timeout
   glycol_setpoint_delta: -1.75
   heater_setpoint_delta: -0.75
   top_end_setpoint_delta: -3
@@ -44,9 +44,9 @@ tma:
   fast_cooling_rate: 2.0 # maximum cooling during daytime or dome closed
   fan_speed:
     fan_speed_min: 900.0
-    fan_speed_max: 1700.0
+    fan_speed_max: 1500.0
     fan_glycol_heater_offset_min: -1.0
-    fan_glycol_heater_offset_max: -1.6
+    fan_glycol_heater_offset_max: -2.0
     fan_throttle_turn_on_temp_diff: 0.05
     fan_throttle_max_temp_diff: 0.2
 dome:
@@ -56,13 +56,13 @@ louver:
   louver_exposed_command: 50.0 # %; the daytime cap
   sun_altitude_threshold: -1.0 # deg; sun altitude dividing day and night louver control
   nighttime_vent_delay: 1800.0 # s after the louvers open before nighttime control starts
-  inside_windspeed_threshold: 2.0 # m/s; target windspeed inside the dome
-  inside_windspeed_deadband: 0.2 # m/s either side of the target
-  upwind_interval: 10.0 # %; nighttime step for upwind louvers
-  downwind_interval: 25.0 # %; nighttime step for downwind louvers
-  wind_interval: 60.0 # s; outside wind direction average
-  anemometer_interval: 15.0 # s; inside windspeed average
-  nighttime_adjustment_interval: 15.0 # s between nighttime steps
+  inside_windspeed_threshold: 4.0 # m/s; target windspeed inside the dome
+  inside_windspeed_deadband: 0.5 # m/s either side of the target
+  upwind_interval: 25.0 # %; nighttime step for upwind louvers
+  downwind_interval: 50.0 # %; nighttime step for downwind louvers
+  wind_interval: 120.0 # s; outside wind direction average
+  anemometer_interval: 60.0 # s; inside windspeed average
+  nighttime_adjustment_interval: 60.0 # s between nighttime steps
 features_to_disable:
   - forecast  # disabled due to unreliable forecast updates
 twilight_definition: astronomical
