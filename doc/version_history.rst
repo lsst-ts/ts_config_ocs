@@ -6,6 +6,22 @@ Version History
 
 .. towncrier release notes start
 
+v0.30.6 (2026-12-16)
+====================
+
+New Features
+------------
+
+- Updated Watcher configuration (SCC-33): Added Simonyi M1M3 Glass Surface DewPointDepression alarm with limits. (`RSO-1189 <https://rubinobs.atlassian.net//browse/RSO-1189>`_)
+- Updates Electrometer:103 config to be a Keysight instead of a Keithley. (`RSO-1239 <https://rubinobs.atlassian.net//browse/RSO-1239>`_)
+
+
+Other Changes and Additions
+---------------------------
+
+- Added location details for Main Generator 1 and Main Generator 2 (ESS:305 and ESS:306). (`SSW-3247 <https://rubinobs.atlassian.net//browse/SSW-3247>`_)
+
+
 v0.30.5 (2026-11-19)
 ====================
 
