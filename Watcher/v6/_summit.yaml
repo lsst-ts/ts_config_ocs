@@ -271,6 +271,52 @@ rules:
     hysteresis: 0.2
     poll_interval: 1
     max_data_age: 30
+  - name: Simonyi M1M3 Glass Surface
+    dew_point_sensors:
+    - sal_name: ESS
+      sal_index: 113
+      sal_topic: tel_dewPoint
+      sal_field: dewPointItem
+      sensor_names:
+      - "M1M3-ESS03"
+    temperature_sensors:
+      - sal_name: ESS
+        sal_index: 114
+        sal_topic: tel_temperature
+        sal_field: temperatureItem
+        sensor_info:
+          - sensor_name: "m1m3-ts-01 2/6"
+            indices: [6]
+          - sensor_name: "m1m3-ts-01 3/6"
+            indices: [13]
+      - sal_name: ESS
+        sal_index: 115
+        sal_topic: tel_temperature
+        sal_field: temperatureItem
+        sensor_info:
+          - sensor_name: "m1m3-ts-02 1/6"
+            indices: [6, 9]
+      - sal_name: ESS
+        sal_index: 116
+        sal_topic: tel_temperature
+        sal_field: temperatureItem
+        sensor_info:
+          - sensor_name: "m1m3-ts-03 3/6"
+            indices: [6, 10]
+      - sal_name: ESS
+        sal_index: 117
+        sal_topic: tel_temperature
+        sal_field: temperatureItem
+        sensor_info:
+          - sensor_name: "m1m3-ts-04 2/6"
+            indices: [2]
+          - sensor_name: "m1m3-ts-04 3/6"
+            indices: [7]
+    warning_level: 2.1
+    critical_level: 1.1
+    hysteresis: 0.2
+    poll_interval: 1
+    max_data_age: 600
   - name: Summit Weather Station
     dew_point_sensors:
     - sal_name: ESS
