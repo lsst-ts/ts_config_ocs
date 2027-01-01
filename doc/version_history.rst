@@ -6,6 +6,21 @@ Version History
 
 .. towncrier release notes start
 
+v0.30.8 (2027-01-01)
+====================
+
+New Features
+------------
+
+- Watcher: for GlycolSensorSupplyFlowChiller alarms, updated num_samples from 25 to 60 to reduce frequency of false alarms due to CSC reconnection. (`SSW-3390 <https://rubinobs.atlassian.net//browse/SSW-3390>`_)
+
+
+Bug Fixes
+---------
+
+- Switched Keysight Electrometers (101, 102, 103) to use TCPIP/SCPI raw socket port. (`SSW-3245 <https://rubinobs.atlassian.net//browse/SSW-3245>`_)
+
+
 v0.30.7 (2026-12-17)
 ====================
 
