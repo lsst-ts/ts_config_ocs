@@ -477,23 +477,6 @@ rules:
       limit_type: lower
       limit_value: 172368.932 #lower than 25 PSI
       severity: CRITICAL
-    - item_name: dynTAsupTS03
-      limit_type: upper
-      limit_value: 30.0
-      severity: CRITICAL
-    - item_name: dynTAsupPS03
-      limit_type: lower
-      limit_value: 172368.932 #lower than 25 PSI
-      severity: CRITICAL
-    - item_name: dynTAsupFS04
-      limit_type: lower
-      limit_value: 10.0
-      time_span: 30.0
-      severity: CRITICAL
-    - item_name: dynTAretPS04
-      limit_type: lower
-      limit_value: 172368.932 #lower than 25 PSI
-      severity: CRITICAL
   - rule_name: Chiller01
     callback_names: [tel_coldGlycolChiller01]
     individual_limits:
