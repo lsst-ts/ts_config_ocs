@@ -587,19 +587,19 @@ rules:
     callback_names: [tel_glycolLineSensors]
     stale_value_limits:
       - item_name: supplyFlowChiller01
-        num_samples: 25
+        num_samples: 60
         severity: CRITICAL
   - rule_name: GlycolSensorSupplyFlowChiller02
     callback_names: [tel_glycolLineSensors]
     stale_value_limits:
       - item_name: supplyFlowChiller02
-        num_samples: 25
+        num_samples: 60
         severity: CRITICAL
   - rule_name: GlycolSensorSupplyFlowChiller03
     callback_names: [tel_glycolLineSensors]
     stale_value_limits:
       - item_name: supplyFlowChiller03
-        num_samples: 25
+        num_samples: 60
         severity: CRITICAL
 - classname: MTHexapodOvercurrent
   configs:
